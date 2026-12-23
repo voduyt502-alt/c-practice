@@ -1,6 +1,18 @@
 # c-practice
 
-C exercises for beginners. Each file is one exercise.
+C exercises and beginner projects written in C.
+
+## Mini project
+
+### [Student Management System](student-management-system/)
+A console-based application to manage student records.
+
+- Add, display, search, update, and delete students.
+- Validate student IDs and GPA values.
+- Save and load records from a local text file.
+- Uses C structures, arrays, functions, and file handling.
+
+[Open source code](student-management-system/main.c) · [Project documentation](student-management-system/README.md)
 
 ## Exercises
 
@@ -21,9 +33,9 @@ C exercises for beginners. Each file is one exercise.
 | bai13.c | Reverse an array |
 | bai14.c | Count even and odd numbers |
 
-## How to build and run
+## How to build and run an exercise
 
-```
+```bash
 gcc -Wall -Wextra bai1.c -o bai1
 ./bai1
 ```
